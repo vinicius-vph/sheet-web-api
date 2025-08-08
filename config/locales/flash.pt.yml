@@ -1,0 +1,9 @@
+pt:
+  flash:
+    not_found: "%{attribute} não encontrado"
+    invalid: "%{attribute} inválido"
+    required: "%{attribute} é obrigatório"
+    created: "%{attribute} criado com sucesso"
+    updated: "%{attribute} atualizado com sucesso"
+    deleted: "%{attribute} excluído com sucesso"
+    not_deleted: "%{attribute} não pode ser excluído"
